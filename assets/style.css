@@ -1,0 +1,121 @@
+:root {
+  --bg: #111111;
+  --card: #18181c;
+  --ink: #e5e5e7;
+  --muted: #a1a1a6;
+  --line: transparent;
+  --accent: #3a9ad9;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+header {
+  padding: 15px 24px;
+  background: var(--card);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #2c2c30;
+}
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+.controls {
+  display: flex;
+  gap: 16px;
+}
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+label {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+select {
+  background: #242428;
+  border: 1px solid #3a3a3c;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  outline: none;
+  cursor: pointer;
+}
+select:focus {
+  border-color: var(--accent);
+}
+main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+#network-container {
+  flex: 1;
+  background: #0e0e11;
+}
+aside {
+  width: 320px;
+  border-left: 1px solid #2c2c30;
+  background: var(--card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+}
+.card {
+  background: #1f1f23;
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #2c2c30;
+}
+h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+#selected-info p {
+  margin: 6px 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+footer {
+  padding: 10px 24px;
+  background: var(--card);
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+  border-top: 1px solid #2c2c30;
+}
